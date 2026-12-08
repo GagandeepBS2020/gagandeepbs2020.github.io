@@ -3,9 +3,9 @@
   "headline": "Aspiring Embedded Systems Engineer | Bare-Metal Programming | Embedded C | STM32 | ESP32 | Free RTOS | Microcontrollers | IoT",
   "tagline": "I build embedded systems that connect hardware with intelligent software.",
   "location": "Bengaluru, Karnataka, India",
-  "photo": "",
+  "photo": "images/me.jpeg",
   "about": "I am a 2026 Electronics and Telecommunication Engineering graduate passionate about Embedded Systems, Firmware Development, and Hardware Design. I have hands-on experience working with microcontrollers such as STM32, ESP32, ESP8266, and Arduino, along with Embedded C, C++, and communication protocols including UART, SPI, and I2C. I have also worked on PCB design, RTL design, IoT-based applications, and MATLAB-based research. I am actively seeking opportunities in Embedded Firmware and Embedded Hardware Engineering where I can apply my technical skills, solve real-world problems, and grow as an engineer.",
-  "resume": "",
+  "resume": "files/resume.pdf",
   "links": {
     "email": "gagandeepbs2004@gmail.com",
     "github": "https://github.com/GagandeepBS2020",
