@@ -1,99 +1,196 @@
 {
-  "name": "Aditya Kumar",
-  "headline": "Embedded systems student | STM32 and PCB design",
-  "tagline": "I like turning datasheets into *working hardware.*",
-  "location": "Pune, India",
+  "name": "Gagandeep B S",
+  "headline": "Aspiring Embedded Systems Engineer | Bare-Metal Programming | Embedded C | STM32 | ESP32 | Free RTOS | Microcontrollers | IoT",
+  "tagline": "I build embedded systems that connect hardware with intelligent software.",
+  "location": "Bengaluru, Karnataka, India",
   "photo": "",
-  "about": "This is sample data. Replace every field with your own details using the form builder.\n\nI'm a third year electronics student who likes building things that run on real hardware. I work mostly with STM32 and ESP32, and I design my own PCBs in KiCad.",
+  "about": "I am a 2026 Electronics and Telecommunication Engineering graduate passionate about Embedded Systems, Firmware Development, and Hardware Design. I have hands-on experience working with microcontrollers such as STM32, ESP32, ESP8266, and Arduino, along with Embedded C, C++, and communication protocols including UART, SPI, and I2C. I have also worked on PCB design, RTL design, IoT-based applications, and MATLAB-based research. I am actively seeking opportunities in Embedded Firmware and Embedded Hardware Engineering where I can apply my technical skills, solve real-world problems, and grow as an engineer.",
   "resume": "",
   "links": {
-    "email": "you@example.com",
-    "github": "https://github.com/your-username",
-    "linkedin": "https://www.linkedin.com/in/your-name",
-    "instagram": "",
+    "email": "gagandeepbs2004@gmail.com",
+    "github": "https://github.com/GagandeepBS2020",
+    "linkedin": "https://www.linkedin.com/in/gagandeep-b-s-6867bb331/",
+    "instagram": "https://www.instagram.com/gagandeepbs2020/",
+    "youtube": "",
     "website": ""
   },
   "skills": [
     {
-      "group": "Embedded",
+      "group": "Programming & Embedded Firmware",
       "items": [
-        "STM32 (HAL and registers)",
-        "ESP32",
+        "C",
         "Embedded C",
+        "C++",
+        "Python",
+        "Data Structures",
+        "Pointers",
+        "Bit Manipulation",
+        "Memory Management",
+        "Linux System Programming",
+        "Bash Scripting"
+      ]
+    },
+    {
+      "group": "Microcontrollers & Embedded Systems",
+      "items": [
+        "STM32",
+        "ESP32",
+        "ESP8266",
+        "Arduino Uno",
+        "8051",
+        "Raspberry Pi",
+        "GPIO",
+        "ADC",
+        "Timers",
+        "Interrupts",
+        "UART",
+        "SPI",
+        "I2C",
+        "CAN",
         "FreeRTOS"
       ]
     },
     {
-      "group": "Hardware",
+      "group": "Embedded Hardware & PCB Design",
       "items": [
+        "Digital Electronics",
+        "Analog Electronics",
+        "Circuit Design",
+        "Schematic Design",
+        "PCB Layout",
         "KiCad",
-        "PCB layout",
-        "Soldering",
-        "Oscilloscope"
+        "Altium Designer",
+        "LTspice",
+        "Sensor Interfacing",
+        "Hardware Debugging",
+        "Hardware-Software Integration"
       ]
     },
     {
-      "group": "Tools",
+      "group": "Development Tools & Technologies",
       "items": [
+        "Keil µVision",
+        "STM32CubeIDE",
+        "Arduino IDE",
+        "VS Code",
         "Git",
-        "Python",
-        "STM32CubeIDE"
+        "GitHub",
+        "Linux",
+        "Ubuntu",
+        "MATLAB",
+        "Verilog",
+        "EDA Playground",
+        "Serial Communication",
+        "Debugging"
       ]
     }
   ],
   "projects": [
     {
-      "title": "4S LiFePO4 battery management board",
-      "description": "Cell balancer and load protection for a 12.8 V pack. Designed the schematic and two layer PCB in KiCad.",
-      "image": "images/project-placeholder.svg",
+      "title": "Cloud-Based Bus Tracking System",
+      "description": "Developed an IoT-based bus tracking system using ESP8266 and GPS. Integrated GPS data acquisition, Wi-Fi connectivity, and Arduino IoT Cloud to monitor and visualize the real-time location of a bus on a dashboard.",
+      "image": "",
       "tags": [
-        "KiCad",
-        "Power",
-        "PCB"
+        "ESP8266",
+        "Embedded C",
+        "GPS",
+        "UART",
+        "IoT",
+        "Arduino IoT Cloud",
+        "Wi-Fi"
       ],
-      "role": "Solo project",
-      "link": "https://github.com/your-username/your-project",
+      "role": "Embedded Systems Developer – Team Project",
+      "link": "",
       "demo": ""
     },
     {
-      "title": "STM32 I2C sensor logger",
-      "description": "Scans the I2C bus and logs a temperature sensor as CSV over UART once per second.",
-      "image": "images/project-placeholder.svg",
+      "title": "Real-Time EV Dashboard & ADAS Warning System",
+      "description": "Developed an embedded monitoring system using Hall-effect and temperature sensors to monitor vehicle parameters. Implemented real-time sensor data acquisition and warning mechanisms to demonstrate vehicle monitoring and ADAS functionality.",
+      "image": "",
       "tags": [
-        "STM32",
-        "I2C",
-        "C"
+        "Embedded C",
+        "Arduino",
+        "Sensors",
+        "Hall Effect Sensor",
+        "Temperature Sensor",
+        "ADAS",
+        "UART"
       ],
-      "role": "Solo project",
-      "link": "https://github.com/your-username/your-project",
+      "role": "",
+      "link": "",
+      "demo": ""
+    },
+    {
+      "title": "Smart Gas and Flame Detection System",
+      "description": "Designed an IoT-based safety monitoring system using ESP8266, MQ-2 gas sensor, and flame sensor. Implemented gas and flame detection with real-time alerts, buzzer indication, relay control, and remote monitoring through the Blynk platform.",
+      "image": "",
+      "tags": [
+        "ESP8266",
+        "Embedded C",
+        "MQ-2",
+        "Flame Sensor",
+        "Blynk",
+        "GPIO",
+        "IoT",
+        "Relay"
+      ],
+      "role": "",
+      "link": "",
+      "demo": ""
+    },
+    {
+      "title": "Reconstruction of Images Based on Compressive Sensing",
+      "description": "Developed an image reconstruction approach using Compressive Sensing techniques to recover images from limited measurements. Implemented CoSaMP (Compressive Sampling Matching Pursuit) and NSCT (Nonsubsampled Contourlet Transform) techniques using MATLAB. Evaluated reconstruction quality using PSNR and SSIM metrics on standard test images such as Lena, Barbara, and Cameraman.",
+      "image": "",
+      "tags": [
+        "MATLAB",
+        "Compressive Sensing",
+        "Image Processing",
+        "CoSaMP",
+        "NSCT",
+        "PSNR",
+        "SSIM",
+        "Signal Processing"
+      ],
+      "role": "Research Project – Team Project",
+      "link": "",
       "demo": ""
     }
   ],
   "experience": [
     {
-      "title": "Embedded intern",
-      "org": "Company name",
-      "period": "Jun 2026 - Aug 2026",
+      "title": "RTL Design Intern",
+      "org": "Nexus Core Innovation",
+      "period": "Feb 2026 - June 2026",
       "points": [
-        "What you built or improved",
-        "A number if you have one, for example tested 40 boards"
+        "Worked on embedded systems and RTL design-based projects.",
+        "Gained practical exposure to microcontrollers and Embedded C programming.",
+        "Worked with communication protocols and core electronics concepts.",
+        "Developed a Verilog-based FSM traffic signal controller with emergency vehicle priority.",
+        "Strengthened knowledge of digital design and hardware-software integration."
       ]
     }
   ],
   "education": [
     {
-      "degree": "B.Tech, Electronics and Telecommunication",
-      "school": "Your college",
-      "period": "2023 - 2027",
-      "detail": ""
+      "degree": "Bachelor of Engineering (B.E.) in Electronics and Telecommunication Engineering",
+      "school": "JAWAHARLAL NEHRU NEW COLLEGE OF ENGINEERING",
+      "period": "2022- 2026",
+      "detail": "2026 Graduate | Electronics and Telecommunication Engineering | Focus areas: Embedded Systems, Embedded C, Microcontrollers, Digital Electronics and PCB Design."
+    },
+    {
+      "degree": "Pre-University Course (PUC) – Science",
+      "school": "VIKASA PU COLLEGE",
+      "period": "2020-2022",
+      "detail": "Physics, Chemistry, Biology and Mathematics (PCMB)"
     }
   ],
   "certifications": [
     {
-      "name": "Certificate name",
-      "issuer": "Issuer",
+      "name": "Reconstruction of Images Based on Compressive Sensing",
+      "issuer": "IJARETY",
       "year": "2026",
-      "link": ""
+      "link": "https://lnkd.in/gaasW-5J"
     }
   ],
   "theme": {
@@ -101,5 +198,5 @@
     "default": "dark",
     "layout": "workbench"
   },
-  "show_credit": true
+  "show_credit": false
 }
